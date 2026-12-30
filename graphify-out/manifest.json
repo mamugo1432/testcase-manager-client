@@ -1,0 +1,116 @@
+{
+  "eslint.config.js": {
+    "mtime": 1798567944.1230843,
+    "seen": 1798626021.3379507,
+    "ast_hash": "0355276bc79439afe3c53e3a2470ca1e",
+    "semantic_hash": ""
+  },
+  "opencode.json": {
+    "mtime": 1798625845.3582087,
+    "seen": 1798626021.3379507,
+    "ast_hash": "3447628a1722dee68b2bd48ae2c6c9ac",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798567944.1251054,
+    "seen": 1798626021.3379507,
+    "ast_hash": "f28d96daeda9276611f6dfac24c160a0",
+    "semantic_hash": ""
+  },
+  "src/App.css": {
+    "mtime": 1798547286.0646734,
+    "seen": 1798626021.3379507,
+    "ast_hash": "efa60320f4ec2ac0dfc408a33d89eb49",
+    "semantic_hash": ""
+  },
+  "src/App.tsx": {
+    "mtime": 1798547286.297721,
+    "seen": 1798626021.3379507,
+    "ast_hash": "e4931f6d58500c8315d8198f9aa64ff0",
+    "semantic_hash": ""
+  },
+  "src/index.css": {
+    "mtime": 1798547286.0826957,
+    "seen": 1798626021.3379507,
+    "ast_hash": "3951a41d28f36579199d0c7567c60c62",
+    "semantic_hash": ""
+  },
+  "src/main.tsx": {
+    "mtime": 1798547286.3037496,
+    "seen": 1798626021.3379507,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": ""
+  },
+  "tsconfig.app.json": {
+    "mtime": 1798547286.1459122,
+    "seen": 1798626021.3379507,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1798547286.1519382,
+    "seen": 1798626021.3379507,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": ""
+  },
+  "tsconfig.node.json": {
+    "mtime": 1798547286.1579459,
+    "seen": 1798626021.3379507,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": ""
+  },
+  "vite.config.ts": {
+    "mtime": 1798567944.1260924,
+    "seen": 1798626021.3379507,
+    "ast_hash": "bed62ad61982726bbb6667acae5131f5",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1798626002.9451256,
+    "seen": 1798626021.3379507,
+    "ast_hash": "985c2e1d3d6b1b9d10b6521b4361a295",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798625434.5232232,
+    "seen": 1798626021.3379507,
+    "ast_hash": "79b44bbb01c6539a35dd6db32df1793b",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1798567944.0915105,
+    "seen": 1798626021.3379507,
+    "ast_hash": "998e81b60995c7ff456e14f46f5e3bf6",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1798547286.2198381,
+    "seen": 1798626021.3379507,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": ""
+  },
+  "public/icons.svg": {
+    "mtime": 1798547286.2416825,
+    "seen": 1798626021.3379507,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": ""
+  },
+  "src/assets/hero.png": {
+    "mtime": 1798547286.193952,
+    "seen": 1798626021.3379507,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": ""
+  },
+  "src/assets/react.svg": {
+    "mtime": 1798547286.2577875,
+    "seen": 1798626021.3379507,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "src/assets/vite.svg": {
+    "mtime": 1798547286.2699246,
+    "seen": 1798626021.3379507,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": ""
+  }
+}

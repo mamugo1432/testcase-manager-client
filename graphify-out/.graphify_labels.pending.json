@@ -1,0 +1,20 @@
+{
+  "0": "compilerOptions",
+  "1": "compilerOptions",
+  "2": "App.tsx",
+  "3": "eslint.config.js",
+  "4": "package.json",
+  "5": "devDependencies",
+  "6": "vite",
+  "7": "scripts",
+  "8": "React + TypeScript + Vite",
+  "9": "opencode.json",
+  "10": "tsconfig.json",
+  "11": "AGENTS.md",
+  "12": "eslint-plugin-react-hooks",
+  "13": "eslint-plugin-react-refresh",
+  "14": "globals",
+  "15": "@types/react@^19.3.4",
+  "16": "@types/react-dom@^19.3.0",
+  "17": "@vitejs/devtools@^0.9.2"
+}
